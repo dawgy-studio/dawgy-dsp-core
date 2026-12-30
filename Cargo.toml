@@ -1,0 +1,21 @@
+[package]
+name = "dawgy-dsp-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-allocation, #![no_std] pure-Rust physical modeling (PluckedString, BowedString) and partitioned convolution DSP kernels compiled to 24 KB WebAssembly"
+homepage = "https://daw.gy"
+repository = "https://github.com/dawgy-studio/dawgy-dsp-core"
+readme = "README.md"
+keywords = ["audio", "dsp", "wasm", "physical-modeling", "convolution"]
+categories = ["multimedia::audio", "wasm", "no-std"]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

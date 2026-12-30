@@ -1,0 +1,39 @@
+{
+  "name": "@dawgy-studio/dsp-core",
+  "version": "0.1.0",
+  "description": "Zero-allocation #![no_std] Rust/WASM physical modeling (PluckedString, BowedString) and partitioned convolution engine for AudioWorklet and Node.js",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://daw.gy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dawgy-studio/dawgy-dsp-core.git"
+  },
+  "keywords": [
+    "audio",
+    "dsp",
+    "wasm",
+    "webassembly",
+    "audioworklet",
+    "physical-modeling",
+    "waveguide",
+    "convolution",
+    "rust",
+    "dawgy"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./js/runtime.d.ts",
+      "import": "./js/runtime.mjs"
+    }
+  },
+  "scripts": {
+    "build:wasm": "cargo build --target wasm32-unknown-unknown --release",
+    "test:rust": "cargo test",
+    "test:wasm": "node --test test/wasm.test.mjs",
+    "test": "npm run test:rust && npm run build:wasm && npm run test:wasm"
+  }
+}
