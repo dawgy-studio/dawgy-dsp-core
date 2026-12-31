@@ -77,6 +77,11 @@ bowed.note_on(440.0, 0.8);
 let bowed_sample = bowed.process_sample();
 ```
 
+## More from DAWgy Studio
+
+- [DAW interchange guide](https://daw.gy/dawproject-reaper) — move Ableton Live, FL Studio, REAPER, Logic Pro, LMMS, and stem ZIP projects into a browser DAW.
+- [Production guides](https://daw.gy/guides) · [Launch DAWgy Studio](https://studio.daw.gy) · [Free audio tools](https://studio.daw.gy/tools)
+
 ## License
 
 MIT — see [`LICENSE`](./LICENSE). Built by [DAWgy Studio](https://daw.gy).
